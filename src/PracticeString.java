@@ -1,6 +1,7 @@
 
 
 import java.util.Arrays;
+import java.util.HashSet;
 import java.util.Scanner;
 
 public class PracticeString {
@@ -71,19 +72,29 @@ public class PracticeString {
 
 
         // revers an array
-        int start = 0;
-        int end  = arr.length-1;
-       while (start < end){
-            int temp = arr[start];
-            arr[start] = arr[end];
-            arr[end] = temp;
+//        int start = 0;
+//        int end  = arr.length-1;
+//       while (start < end){
+//            int temp = arr[start];
+//            arr[start] = arr[end];
+//            arr[end] = temp;
+//
+//            start++;
+//            end--;
+//
+//        }
+//        System.out.println(Arrays.toString(arr));
 
-            start++;
-            end--;
 
+        //Remove the duplicate
+
+        HashSet<Integer> hs = new HashSet<>();
+
+        for(int num : arr) {
+            hs.add(num);
         }
-        System.out.println(Arrays.toString(arr));
 
+        System.out.println(hs);
     }
 
 }
