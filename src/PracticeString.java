@@ -15,26 +15,49 @@ public class PracticeString {
 
 
         // reverse a number
-
-        int num  = sc.nextInt();
-         int rev =0;
-         int original = num;
-         boolean ispalindrome = false;
-
-        while (num > 0) {
-            int digit = num % 10;
-            rev = rev * 10 + digit;
-            num = num / 10;
-        }
+//
+//        int num  = sc.nextInt();
+//         int rev =0;
+//         int original = num;
+//         boolean ispalindrome = false;
+//
+//        while (num > 0) {
+//            int digit = num % 10;
+//            rev = rev * 10 + digit;
+//            num = num / 10;
+//        }
        // System.out.println(rev);
 
         //Palindrome Number
-        if(rev == original) {
-           ispalindrome = true;
-        } else {
-            ispalindrome = false;
+//        if(rev == original) {
+//           ispalindrome = true;
+//        } else {
+//            ispalindrome = false;
+//        }
+//        System.out.println(ispalindrome);
+//
+
+
+
+        // find the largest element in array practice
+
+        int n = sc.nextInt();
+
+        int arr[] = new int[n];
+
+
+        for(int i=0;i<n;i++) {
+            arr[i] = sc.nextInt();
         }
-        System.out.println(ispalindrome);
+        int max = arr[0];
+        for(int i=1;i<arr.length;i++) {
+            if( arr[i] > max){
+                 max = arr[i];
+            }
+        }
+
+
+        System.out.println(max);
 
     }
 
