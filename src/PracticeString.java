@@ -87,14 +87,34 @@ public class PracticeString {
 
 
         //Remove the duplicate
+//          HashSet<Integer> hs = new HashSet<>();
+//        for(int num : arr) {
+//            hs.add(num);
+//        }
+//        System.out.println(hs);
+//
 
-        HashSet<Integer> hs = new HashSet<>();
 
-        for(int num : arr) {
-            hs.add(num);
+
+
+        // Two sum
+
+
+
+        int target = sc.nextInt();
+
+        for(int i=0;i<arr.length;i++) {
+            for(int j=i+1;j<arr.length;j++){
+
+                if(arr[i] + arr[j] == target) {
+                    System.out.println("Numbers: " + arr[i] + " and " + arr[j]);
+
+                    System.out.println("Indices: "   + i + " and " + j);
+                }
+            }
         }
 
-        System.out.println(hs);
+
     }
 
 }
