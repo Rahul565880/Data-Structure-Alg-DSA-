@@ -101,19 +101,34 @@ public class PracticeString {
 
 
 
-        int target = sc.nextInt();
+//        int target = sc.nextInt();
+//
+//        for(int i=0;i<arr.length;i++) {
+//            for(int j=i+1;j<arr.length;j++){
+//
+//                if(arr[i] + arr[j] == target) {
+//                    System.out.println("Numbers: " + arr[i] + " and " + arr[j]);
+//
+//                    System.out.println("Indices: "   + i + " and " + j);
+//                }
+//            }
+//        }
 
+
+        //  move Zeros to end
+
+            int j=0;
         for(int i=0;i<arr.length;i++) {
-            for(int j=i+1;j<arr.length;j++){
-
-                if(arr[i] + arr[j] == target) {
-                    System.out.println("Numbers: " + arr[i] + " and " + arr[j]);
-
-                    System.out.println("Indices: "   + i + " and " + j);
-                }
+            if(arr[i] != 0){
+                arr[j] = arr[i];
+                j++;
             }
         }
-
+        while (j<arr.length) {
+            arr[j] = 0;
+            j++;
+        }
+        System.out.println(Arrays.toString(arr));
 
     }
 
